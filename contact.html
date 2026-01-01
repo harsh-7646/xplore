@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Gourmet Bistro</title>
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <!-- Add Google Maps API script -->
+  <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_GOOGLE_MAPS_API_KEY&callback=initMap" async defer></script>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <!-- <header>
+    <div class="navbar">
+      <a href="/" class="logo">Gourmet Bistro</a>
+      <nav>
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/menu">Menu</a></li>
+          <li><a href="/services">Services</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header> -->
+
+  <header>
+    <a href="#" class= "logo">XPLORE</a>
+    <div class="bx bx-menu" id= "menu-icon"></div>
+    
+    <ul class="navbar">
+        <li><a href= "restaurant.html" >Home</a></li>
+        <li><a href= "about.html">About</a></li>
+        <li><a href= "menu.html" >Menu</a></li>
+        <li><a href= "services.html" >Service</a></li>
+        <li><a href= "contact.html" >Contact</a></li>
+        <li><a href= "login.html" >Login</a></li>
+   </ul>
+</header>
+
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <div class="container">
+      <h1 class="text-white">Contact Us</h1>
+      <p class="text-white">We'd love to hear from you! Whether you have a question, feedback, or a special request, our team is here to assist you.</p>
+      
+      <div class="contact-info">
+        <div class="info-item">
+          <h2>Our Address</h2>
+          <p>123 Gourmet St, Culinary City, Tastyland</p>
+        </div>
+        <div class="info-item">
+          <h2>Phone Number</h2>
+          <p>+1 234 567 890</p>
+        </div>
+        <div class="info-item">
+          <h2>Email Address</h2>
+          <p><a href="mailto:contact@gourmetbistro.com">contact@gourmetbistro.com</a></p>
+        </div>
+      </div>
+      
+
+      <!-- Contact Form -->
+      
+  </section>
+  <div class="contact-form">
+    <h2>Send Us a Message</h2>
+    <form action="#" method="post">
+      <div class="form-group">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+      <div class="form-group">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <div class="form-group">
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" required></textarea>
+      </div>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+  </div>
+</div>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2024 Gourmet Bistro. All Rights Reserved. | <a href="/privacy-policy">Privacy Policy</a></p>
+    </div>
+  </footer>
+
+  <script>
+    function initMap() {
+      var restaurantLocation = { lat: 40.7128, lng: -74.0060 }; // Set the restaurant's coordinates
+      var map = new google.maps.Map(document.getElementById("map"), {
+        zoom: 14,
+        center: restaurantLocation
+      });
+      var marker = new google.maps.Marker({
+        position: restaurantLocation,
+        map: map
+      });
+    }
+  </script>
+</body>
+</html>
